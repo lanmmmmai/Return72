@@ -1,0 +1,21 @@
+Âm thanh RETURN 72 - nguồn Freesound (https://freesound.org), tất cả giấy phép CC0 1.0 (không bắt buộc ghi công).
+Bản tải là preview OGG chất lượng cao, đã xử lý: mono, lặp liền mạch (crossfade), tách bước chân, cân mức to (RMS).
+
+music_main.ogg <- "ambient strings piano ost" của fondovsun, https://freesound.org/people/fondovsun/sounds/777092/
+amb_present.ogg <- "Summer forest ambiance with birds/wind&leaves throughout 2" của KieranKeegan, https://freesound.org/people/KieranKeegan/sounds/434563/
+amb_1972.ogg <- "BattleField Ambience (Loop)" của banan_, https://freesound.org/people/banan_/sounds/385895/
+artillery_distant.ogg <- "Distant Explosion" của Qvantor, https://freesound.org/people/Qvantor/sounds/879283/
+artillery_distant_2.ogg <- "Gun_big_reverb 2.wav" của deleted_user_2104797, https://freesound.org/people/deleted_user_2104797/sounds/164665/
+artillery_distant_3.ogg <- "Gun_big_reverb 1.wav" của deleted_user_2104797, https://freesound.org/people/deleted_user_2104797/sounds/164666/
+artillery_distant_4.ogg <- "Gun_big_reverb 3.wav" của deleted_user_2104797, https://freesound.org/people/deleted_user_2104797/sounds/164668/
+step_stone, step_stone_2..8.ogg <- "walking on stone" của HyperFoley, https://freesound.org/people/HyperFoley/sounds/792077/
+step_grass, step_grass_2..8.ogg <- "passos grama.wav" của AgnesLenz, https://freesound.org/people/AgnesLenz/sounds/580699/
+step_mud, step_mud_2..8.ogg <- "mudsteps" của saha213131, https://freesound.org/people/saha213131/sounds/730197/
+relic_pickup.ogg <- "Gem Sparkle" của Qvantor, https://freesound.org/people/Qvantor/sounds/878614/
+era_echo.ogg <- "Bell 03" của ganapataye, https://freesound.org/people/ganapataye/sounds/390200/ (giữ từ bản trước, nâng mức to)
+
+Âm cũ (SFXMint + Freesound trước đó) được giữ ở Tools/AudioOld.
+music_1972.ogg <- "Dark Strings Music 02" của Magmi.Soundtracks, https://freesound.org/people/Magmi.Soundtracks/sounds/507741/ (nhạc riêng thời 1972, lặp liền mạch)
+music_1972_act1.ogg <- "Orchestral Suspense Loop 1" của awrmacd, https://freesound.org/people/awrmacd/sounds/387223/ (cue Hồi 1, đoạn 24–70s, lặp liền mạch)
+music_1972_act2.ogg <- "Dark Night Sad Mood String Violin Viola Drone" của szegvari, https://freesound.org/people/szegvari/sounds/612949/ (cue Hồi 2 ban đêm, lặp liền mạch)
+music_1972.ogg dùng làm cue Hồi 3 trở đi.

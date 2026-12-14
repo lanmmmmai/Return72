@@ -1,0 +1,9 @@
+Thư mục video thật cho RETURN72 (sheet Video trong checklist).
+
+Đặt file theo đúng mã, đuôi .mp4:
+  V00-1.mp4  V00-2.mp4  V01.mp4  V02-1.mp4  V02-2.mp4  V02-3.mp4  V02-4.mp4
+  V03-1.mp4  V03-2.mp4  d39.mp4  d74.mp4
+
+Chỉ chép file khi đã chốt quyền sử dụng. Build lại là game tự dùng video thay cho thẻ ngày.
+Mã nào chưa có file thì game vẫn hiện thẻ ngày như cũ.
+Nên dùng H.264 + AAC, 1280x720, dưới 15 MB mỗi video (bản web tải qua mạng).

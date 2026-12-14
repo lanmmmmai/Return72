@@ -1,0 +1,235 @@
+{
+  "_ghi_chu": "Bộ tư liệu cho 'Hỏi Saly'. Saly CHỈ được trả lời dựa trên các mục có approved = true. kind: lich_su (sự kiện thật), dia_danh, tro_choi (nội dung hư cấu trong game), ky_vat, saly. check = điều tác giả cần đối chiếu trước khi phát hành. Sửa file này rồi chạy: python3 Tools/Supabase/deploy_saly_ask.py knowledge",
+  "items": [
+    {
+      "id": "ls-81-ngay",
+      "kind": "lich_su",
+      "title": "81 ngày đêm bảo vệ Thành cổ Quảng Trị",
+      "keywords": "81 ngày đêm, thành cổ, quảng trị, 1972, bao lâu, bao nhiêu ngày, khi nào, bắt đầu, kết thúc, 28/6, 16/9",
+      "text": "Cuộc chiến đấu bảo vệ Thành cổ và thị xã Quảng Trị kéo dài 81 ngày đêm, từ 28/6 đến 16/9/1972. Quân Giải phóng giữ thị xã trước cuộc phản công lớn của Quân đội Sài Gòn, được không quân, hải quân và pháo binh Mỹ yểm trợ mạnh. Đêm 15 rạng 16/9/1972, các đơn vị cuối cùng rút sang bờ Bắc sông Thạch Hãn.",
+      "source": "Tư liệu Khu di tích Thành cổ Quảng Trị",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "ls-giai-phong-quang-tri",
+      "kind": "lich_su",
+      "title": "Giải phóng Quảng Trị, mùa xuân–hè 1972",
+      "keywords": "giải phóng, 1/5/1972, chiến dịch trị thiên, xuân hè 1972, trước đó, vì sao",
+      "text": "Trong Chiến dịch Trị – Thiên mùa xuân – hè 1972, Quân Giải phóng tiến công và giải phóng tỉnh Quảng Trị, trong đó có thị xã Quảng Trị, ngày 1/5/1972. Sau đó phía Sài Gòn mở cuộc phản công để tái chiếm, dẫn tới 81 ngày đêm giữ Thành cổ.",
+      "source": "Tư liệu lịch sử Chiến dịch Trị – Thiên 1972",
+      "check": "Đối chiếu tên chiến dịch và ngày 1/5/1972.",
+      "approved": true
+    },
+    {
+      "id": "ls-phan-cong",
+      "kind": "lich_su",
+      "title": "Cuộc phản công tái chiếm Quảng Trị",
+      "keywords": "phản công, tái chiếm, lam sơn 72, quân đội sài gòn, mỹ, không quân, pháo hạm, b-52, đối phương",
+      "text": "Từ cuối tháng 6/1972, Quân đội Sài Gòn mở cuộc hành quân tái chiếm Quảng Trị (thường gọi là Lam Sơn 72), dùng các lực lượng tinh nhuệ như sư đoàn dù và thủy quân lục chiến. Mỹ yểm trợ bằng máy bay, kể cả B-52, và pháo từ tàu chiến ngoài biển. Thành cổ và thị xã bị bắn phá rất nặng nề.",
+      "source": "Tư liệu lịch sử chiến tranh 1972",
+      "check": "Đối chiếu tên cuộc hành quân và các lực lượng tham gia.",
+      "approved": true
+    },
+    {
+      "id": "ls-bom-dan",
+      "kind": "lich_su",
+      "title": "Mức độ bom đạn",
+      "keywords": "bom đạn, bao nhiêu tấn, bom nguyên tử, ác liệt, tàn phá, khốc liệt",
+      "text": "Trong 81 ngày đêm, thị xã và Thành cổ Quảng Trị phải hứng chịu một khối lượng bom đạn cực lớn. Tư liệu thường nhắc khoảng 328.000 tấn, và so sánh sức công phá với nhiều quả bom nguyên tử. Gần như toàn bộ thị xã bị san phẳng; tường thành chỉ còn lại một phần.",
+      "source": "Tư liệu Khu di tích Thành cổ Quảng Trị",
+      "check": "Đối chiếu con số 328.000 tấn và cách so sánh với bom nguyên tử trước khi phát hành.",
+      "approved": true
+    },
+    {
+      "id": "ls-paris",
+      "kind": "lich_su",
+      "title": "Liên quan tới Hội nghị Paris",
+      "keywords": "paris, hội nghị paris, hiệp định paris, đàm phán, ý nghĩa, tại sao giữ thành cổ",
+      "text": "Cuộc chiến ở Thành cổ diễn ra cùng lúc với đàm phán tại Hội nghị Paris. Việc giữ Quảng Trị có ý nghĩa lớn trên bàn đàm phán. Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký ngày 27/1/1973.",
+      "source": "Tư liệu lịch sử Hiệp định Paris 1973",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "ls-sinh-vien",
+      "kind": "lich_su",
+      "title": "Những người lính sinh viên",
+      "keywords": "sinh viên, xếp bút nghiên, trẻ, tuổi, ai chiến đấu, người lính, hà nội, đại học",
+      "text": "Nhiều chiến sĩ ở Thành cổ năm 1972 là sinh viên các trường đại học, đặc biệt ở Hà Nội, tạm gác việc học để nhập ngũ từ năm 1971–1972. Phần lớn còn rất trẻ, mới khoảng 18–20 tuổi. Nhiều người không trở về; những lá thư, nhật ký họ để lại nay được trưng bày và in thành sách.",
+      "source": "Trưng bày chuyên đề Chiến sĩ sinh viên Thành cổ Quảng Trị",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "dd-thanh-co",
+      "kind": "dia_danh",
+      "title": "Thành cổ Quảng Trị — công trình",
+      "keywords": "xây dựng, ai xây, năm nào, gia long, minh mạng, hình vuông, bốn cửa, hào, kiến trúc, lịch sử thành",
+      "text": "Thành cổ Quảng Trị được xây dưới triều Nguyễn: ban đầu đắp bằng đất thời vua Gia Long (khoảng 1809), sau đó được xây lại bằng gạch thời vua Minh Mạng (khoảng 1837). Thành gần hình vuông, có bốn cửa chính Đông, Tây, Nam, Bắc, bao quanh là hào nước. Trước 1972, đây là nơi đặt cơ quan hành chính của tỉnh.",
+      "source": "Tư liệu Khu di tích Thành cổ Quảng Trị",
+      "check": "Đối chiếu các mốc năm 1809 và 1837.",
+      "approved": true
+    },
+    {
+      "id": "dd-thach-han",
+      "kind": "dia_danh",
+      "title": "Sông Thạch Hãn",
+      "keywords": "thạch hãn, sông, vượt sông, bến đò, tiếp viện, thả hoa đăng, hoa đăng",
+      "text": "Sông Thạch Hãn chảy qua thị xã Quảng Trị. Năm 1972, chiến sĩ và tiếp tế phải vượt sông vào Thành cổ, chủ yếu ban đêm, dưới bom pháo dày đặc; rất nhiều người đã hy sinh trên dòng sông này. Ngày nay, mỗi dịp tưởng niệm, người dân và du khách thả hoa đăng trên sông Thạch Hãn để tri ân.",
+      "source": "Tư liệu Khu di tích Thành cổ Quảng Trị",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "dd-hom-nay",
+      "kind": "dia_danh",
+      "title": "Thành cổ Quảng Trị ngày nay",
+      "keywords": "ngày nay, thành cổ hôm nay, di tích, đài tưởng niệm, tham quan, bảo tàng, di tích quốc gia đặc biệt, thăm",
+      "text": "Ngày nay Thành cổ Quảng Trị là khu di tích tưởng niệm, được xếp hạng Di tích quốc gia đặc biệt. Giữa thành có Đài tưởng niệm, xung quanh là cỏ xanh và các dấu tích tường thành, cửa thành còn lại. Khu di tích có nhà trưng bày hiện vật. Khi tham quan, du khách được mong đợi giữ thái độ trang nghiêm.",
+      "source": "Tư liệu Khu di tích Thành cổ Quảng Trị",
+      "check": "Đối chiếu năm xếp hạng Di tích quốc gia đặc biệt nếu muốn Saly nói năm.",
+      "approved": true
+    },
+    {
+      "id": "dd-cac-cua",
+      "kind": "dia_danh",
+      "title": "Các cửa thành trong game",
+      "keywords": "cửa đông, cửa tây, cửa nam, cửa bắc, góc đông bắc, cổng",
+      "text": "Trong game, Hồi 1 diễn ra ở mặt Cửa Đông, Hồi 3 đi qua Góc Đông Bắc tới Cửa Tây, Hồi 4 kết thúc ở Cửa Tây hôm nay. Cửa Tây ngày nay là một trong những dấu tích còn khá rõ của Thành cổ.",
+      "source": "Thiết kế màn chơi RETURN 72",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "tc-gioi-thieu",
+      "kind": "tro_choi",
+      "title": "RETURN 72 là gì",
+      "keywords": "game, trò chơi, return 72, nội dung, cốt truyện, hai thời, hiện tại, 1972, chơi thế nào",
+      "text": "RETURN 72 là trò chơi tưởng niệm 81 ngày đêm Thành cổ Quảng Trị. Người chơi là Hải, một sinh viên hôm nay đến thăm Thành cổ. Chạm vào kỷ vật, Hải trở về ký ức mùa hè 1972. Game có bốn hồi, đi qua hai thời: hiện tại yên bình và năm 1972 khói lửa. Nhân vật trong game là hư cấu; bối cảnh lấy cảm hứng từ sự kiện có thật.",
+      "source": "Thiết kế RETURN 72",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "tc-hoi1",
+      "kind": "tro_choi",
+      "title": "Hồi 1 · Giữ Cửa Đông",
+      "keywords": "hồi 1, hồi một, cửa đông, nhiệm vụ đầu, tín, tổ ba, dây điện thoại, tuyến gạch đổ",
+      "text": "Hồi 1 (hư cấu, đêm 13 rạng 14/7/1972): Hải vào hầm Cửa Đông nhận lệnh của anh Tín, cầm chiếc bi đông móp, rồi ra tuyến gạch đổ giữ mặt Đông cùng tổ ba. Người chơi phải chọn giữa kéo đồng đội vào nấp hay nối lại dây điện thoại. Cuối hồi, anh Tín bị thương và được cáng vào hầm.",
+      "source": "Kịch bản RETURN 72, Hồi 1",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "tc-hoi2",
+      "kind": "tro_choi",
+      "title": "Hồi 2 · Đêm qua Thạch Hãn",
+      "keywords": "hồi 2, hồi hai, thạch hãn, bến tả kiên, vượt sông, hầm ba gian, thuốc, đạn",
+      "text": "Hồi 2 (hư cấu, tháng 8/1972): Hải vượt sông Thạch Hãn ban đêm từ bến Tả Kiên, đưa hàng và người dẫn đường vào Thành cổ, chịu oanh kích trong hầm, rồi tới hầm ba gian. Người chơi phải chọn mang thuốc cho anh Tín hay đạn cho chốt. Chiếc bi đông móp được chuyền tay nhau trong hầm.",
+      "source": "Kịch bản RETURN 72, Hồi 2",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "tc-hoi3",
+      "kind": "tro_choi",
+      "title": "Hồi 3 · Người ở lại sau cùng",
+      "keywords": "hồi 3, hồi ba, mưa lũ, góc đông bắc, lệnh rút, tải thương, duyên, sổ tay, toàn",
+      "text": "Hồi 3 (hư cấu, 7–16/9/1972): mưa lũ, Hải qua ba góc thành tới Góc Đông Bắc, giữ hành lang tải thương. Khi có lệnh rút, người chơi chọn cách chia nhóm. Trước Cửa Tây, chị Duyên trao cho Hải cuốn sổ tay chiến trường.",
+      "source": "Kịch bản RETURN 72, Hồi 3",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "tc-hoi4",
+      "kind": "tro_choi",
+      "title": "Hồi 4 · Trở về",
+      "keywords": "hồi 4, hồi bốn, kết thúc, hết, trở về, hiện tại, cửa tây hôm nay, đi tự do",
+      "text": "Hồi 4 diễn ra ở hiện tại, tại Cửa Tây. Hải trở về, đi tự do không có nhiệm vụ, nghe lại giọng những người đồng đội tùy theo các lựa chọn đã làm ở ba hồi trước. Hồi này yên lặng, dành để tưởng nhớ.",
+      "source": "Kịch bản RETURN 72, Hồi 4",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "tc-nhan-vat",
+      "kind": "tro_choi",
+      "title": "Các nhân vật trong game",
+      "keywords": "nhân vật, hải, tín, toàn, nghiêm, duyên, quang, bộ đội, có thật không, người thật",
+      "text": "Hải (người chơi), anh Tín (người giao lệnh ở Cửa Đông), Toàn, Nghiêm, chị Duyên, cùng các bộ đội trong tổ đều là nhân vật hư cấu, không phải người thật. Họ được viết để gợi lại tinh thần của những người lính năm 1972, không mô phỏng một cá nhân có thật nào.",
+      "source": "Thiết kế RETURN 72",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "tc-lua-chon",
+      "kind": "tro_choi",
+      "title": "Các lựa chọn và kết thúc",
+      "keywords": "lựa chọn, chọn gì, kết thúc khác, ảnh hưởng, đúng sai",
+      "text": "Game có ba lựa chọn lớn ở Hồi 1, 2 và 3. Không có lựa chọn đúng hay sai; mỗi lựa chọn làm thay đổi giọng nói và lời nhắn Hải nghe lại ở Hồi 4.",
+      "source": "Thiết kế RETURN 72",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "kv-bi-dong",
+      "kind": "ky_vat",
+      "title": "Kỷ vật: Chiếc bi đông nhôm móp (A3)",
+      "keywords": "bi đông, bình nước, móp, a3, kỷ vật, nước",
+      "text": "Chiếc bi đông nhôm quân dụng móp một vệt sâu vì mảnh pháo nhưng vẫn giữ được ngụm nước cuối cùng chuyền tay nhau dưới chiến hào. Trong game, đây là kỷ vật nối ba chặng ký ức của Hải: Cửa Đông, hầm dưới thành và bến vượt sông Thạch Hãn.",
+      "source": "Nhóm hiện vật 'Hành trang người lính' — Bảo tàng Thành cổ Quảng Trị (cảm hứng)",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "kv-mu-coi",
+      "kind": "ky_vat",
+      "title": "Kỷ vật: Chiếc mũ cối lính sinh viên",
+      "keywords": "mũ cối, mũ, tên, sinh viên, kỷ vật",
+      "text": "Chiếc mũ cối bọc vải xanh đã bạc màu; bên trong vành mũ còn nét mực ghi vội tên người chiến sĩ sinh viên. Mũ cối là vật dụng quen thuộc của bộ đội thời kỳ đó.",
+      "source": "Trưng bày chuyên đề Chiến sĩ sinh viên Thành cổ Quảng Trị 1972 (cảm hứng)",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "kv-so-tay",
+      "kind": "ky_vat",
+      "title": "Kỷ vật: Cuốn sổ tay chiến trường nhòe nước mưa",
+      "keywords": "sổ tay, sổ, thư, nhật ký, ghi chép, kỷ vật",
+      "text": "Cuốn sổ nhỏ bọc nilon, ghi sơ đồ trinh sát và những dòng thư chưa kịp gửi về quê, trong những ngày mưa cuối tháng 8/1972. Trong game, chị Duyên trao cuốn sổ cho Hải trước Cửa Tây.",
+      "source": "Tổng hợp từ 'Những bức thư Thành cổ Quảng Trị', NXB Quân đội Nhân dân (cảm hứng)",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "kv-den-dau",
+      "kind": "ky_vat",
+      "title": "Kỷ vật: Chiếc đèn dầu tự chế dưới hầm",
+      "keywords": "đèn dầu, đèn, hầm, quân y, phẫu thuật, kỷ vật",
+      "text": "Chiếc đèn nhỏ làm từ lọ thủy tinh thuốc tiêm và vỏ đạn đồng, soi sáng những ca băng bó dưới căn hầm phía Tây Thành cổ. Căn hầm trong game là tái dựng nghệ thuật, không phải công trình nguyên gốc.",
+      "source": "Hồi ký quân y mặt trận Quảng Trị 1972 (tái dựng nghệ thuật)",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "sl-saly",
+      "kind": "saly",
+      "title": "Saly là ai",
+      "keywords": "saly, bạn là ai, là ai, hệ thống, hướng dẫn, trợ lý",
+      "text": "Saly là người hướng dẫn trong RETURN 72, mặc quân phục của nữ chiến sĩ năm 1972. Saly đồng hành cùng Hải qua bốn hồi, chỉ dẫn nhiệm vụ và trả lời câu hỏi về Thành cổ dựa trên bộ tư liệu của trò chơi.",
+      "source": "Thiết kế RETURN 72",
+      "check": "",
+      "approved": true
+    },
+    {
+      "id": "sl-dieu-khien",
+      "kind": "saly",
+      "title": "Cách điều khiển",
+      "keywords": "điều khiển, phím, di chuyển, bắn, nhảy, cúi, tương tác, làm sao, cách chơi, nút",
+      "text": "Trên máy tính: WASD để di chuyển, Shift để chạy, Space để nhảy, C để cúi, E để tương tác, F để bắn, G để ném lựu đạn, Esc để tạm dừng. Trên điện thoại: kéo joystick bên trái để đi, bấm các nút tròn bên phải. Có thể bật hoặc tắt nút cảm ứng trong Cài đặt.",
+      "source": "Hướng dẫn RETURN 72",
+      "check": "",
+      "approved": true
+    }
+  ]
+}

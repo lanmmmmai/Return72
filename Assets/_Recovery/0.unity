@@ -1,0 +1,1554 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 1
+  m_FogColor: {r: 0.86, g: 0.9, b: 0.93, a: 1}
+  m_FogMode: 1
+  m_FogDensity: 0.01
+  m_LinearFogStart: 65
+  m_LinearFogEnd: 190
+  m_AmbientSkyColor: {r: 0.62, g: 0.65, b: 0.68, a: 1}
+  m_AmbientEquatorColor: {r: 0.86, g: 0.9, b: 0.93, a: 1}
+  m_AmbientGroundColor: {r: 0.38, g: 0.4, b: 0.36, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 1
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 2
+    m_PVRDenoiserTypeIndirect: 2
+    m_PVRDenoiserTypeAO: 2
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &744904446
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 744904448}
+  - component: {fileID: 744904447}
+  m_Layer: 0
+  m_Name: CitadelModels
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &744904447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 744904446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06486717b08664b60946a4e6d5af8893, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RETURN72.World.CitadelModelPlacer
+  modelFolder: _RETURN72/Art/Models
+  greyboxRoot: {fileID: 0}
+  removeGreybox: 1
+  createWalkableGroundFloor: 1
+  groundFloorSize: {x: 400, y: 400}
+  mobileMeshColliderTriangleLimit: 20000
+  models:
+  - label: "C\u1ED5ng Th\xE0nh Ch\xEDnh (V\xF2m c\u1ED5ng + L\u1EA7u m\xE1i ng\xF3i)"
+    fileName: thanhco.glb
+    enabled: 1
+    position: {x: 0, y: 0, z: 0}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 10
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh Nam - Tr\xE1i 1 (Kh\xEDt tr\u1EE5 C\u1ED5ng Ti\u1EC1n)"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -11.6, y: 0, z: 0}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh Nam - Tr\xE1i 2"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -25.8, y: 0, z: 0}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh Nam - Tr\xE1i 3 (N\u1ED1i g\xF3c T\xE2y Nam)"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -40, y: 0, z: 0}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh Nam - Ph\u1EA3i 1 (Kh\xEDt tr\u1EE5 C\u1ED5ng Ti\u1EC1n)"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 11.6, y: 0, z: 0}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh Nam - Ph\u1EA3i 2"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 25.8, y: 0, z: 0}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh Nam - Ph\u1EA3i 3 (N\u1ED1i g\xF3c \u0110\xF4ng Nam)"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 40, y: 0, z: 0}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\u1ED5ng H\u1EEFu - ph\xEDa T\xE2y (Gi\u1ED1ng h\u1EC7t C\u1ED5ng Ti\u1EC1n)"
+    fileName: thanhco.glb
+    enabled: 1
+    position: {x: -52, y: 0, z: 52}
+    eulerRotation: {x: 0, y: 90, z: 0}
+    targetSizeMeters: 10
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh T\xE2y - Nam 1"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -52, y: 0, z: 40.4}
+    eulerRotation: {x: 0, y: 90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh T\xE2y - Nam 2"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -52, y: 0, z: 26.2}
+    eulerRotation: {x: 0, y: 90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh T\xE2y - Nam 3"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -52, y: 0, z: 12}
+    eulerRotation: {x: 0, y: 90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh T\xE2y - B\u1EAFc 1"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -52, y: 0, z: 63.6}
+    eulerRotation: {x: 0, y: 90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh T\xE2y - B\u1EAFc 2"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -52, y: 0, z: 77.8}
+    eulerRotation: {x: 0, y: 90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh T\xE2y - B\u1EAFc 3"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -52, y: 0, z: 92}
+    eulerRotation: {x: 0, y: 90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "\u0110\u01B0\u1EDDng ngang C\u1ED5ng H\u1EEFu (T\xE2y)"
+    fileName: duongdi_ngang.glb
+    enabled: 1
+    position: {x: -55.8, y: 0.02, z: 52}
+    eulerRotation: {x: 0, y: 90, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.34333, z: 0.45}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\u1EA7u \u0111\xE1 C\u1ED5ng H\u1EEFu (T\xE2y)"
+    fileName: duongdi_cau.glb
+    enabled: 1
+    position: {x: -67.3, y: 0.025, z: 52}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 20.6
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.6, z: 0.56}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\u1ED5ng T\u1EA3 - ph\xEDa \u0110\xF4ng (Gi\u1ED1ng h\u1EC7t C\u1ED5ng Ti\u1EC1n)"
+    fileName: thanhco.glb
+    enabled: 1
+    position: {x: 52, y: 0, z: 52}
+    eulerRotation: {x: 0, y: -90, z: 0}
+    targetSizeMeters: 10
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh \u0110\xF4ng - Nam 1"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 52, y: 0, z: 40.4}
+    eulerRotation: {x: 0, y: -90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh \u0110\xF4ng - Nam 2"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 52, y: 0, z: 26.2}
+    eulerRotation: {x: 0, y: -90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh \u0110\xF4ng - Nam 3"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 52, y: 0, z: 12}
+    eulerRotation: {x: 0, y: -90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh \u0110\xF4ng - B\u1EAFc 1"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 52, y: 0, z: 63.6}
+    eulerRotation: {x: 0, y: -90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh \u0110\xF4ng - B\u1EAFc 2"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 52, y: 0, z: 77.8}
+    eulerRotation: {x: 0, y: -90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh \u0110\xF4ng - B\u1EAFc 3"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 52, y: 0, z: 92}
+    eulerRotation: {x: 0, y: -90, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "\u0110\u01B0\u1EDDng ngang C\u1ED5ng T\u1EA3 (\u0110\xF4ng)"
+    fileName: duongdi_ngang.glb
+    enabled: 1
+    position: {x: 55.8, y: 0.02, z: 52}
+    eulerRotation: {x: 0, y: -90, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.34333, z: 0.45}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\u1EA7u \u0111\xE1 C\u1ED5ng T\u1EA3 (\u0110\xF4ng)"
+    fileName: duongdi_cau.glb
+    enabled: 1
+    position: {x: 67.3, y: 0.025, z: 52}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 20.6
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.6, z: 0.56}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\u1ED5ng H\u1EADu - ph\xEDa B\u1EAFc (Gi\u1ED1ng h\u1EC7t C\u1ED5ng Ti\u1EC1n)"
+    fileName: thanhco.glb
+    enabled: 1
+    position: {x: 0, y: 0, z: 104}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 10
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh B\u1EAFc - T\xE2y 1"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -11.6, y: 0, z: 104}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh B\u1EAFc - T\xE2y 2"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -25.8, y: 0, z: 104}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh B\u1EAFc - T\xE2y 3"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: -40, y: 0, z: 104}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh B\u1EAFc - \u0110\xF4ng 1"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 11.6, y: 0, z: 104}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh B\u1EAFc - \u0110\xF4ng 2"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 25.8, y: 0, z: 104}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: -1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "T\u01B0\u1EDDng Th\xE0nh B\u1EAFc - \u0110\xF4ng 3"
+    fileName: congthanh.glb
+    enabled: 1
+    position: {x: 40, y: 0, z: 104}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 12.526
+    scale: 1
+    axisScaleMultiplier: {x: 1.15, y: 0.72, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "\u0110\u01B0\u1EDDng ngang C\u1ED5ng H\u1EADu (B\u1EAFc)"
+    fileName: duongdi_ngang.glb
+    enabled: 1
+    position: {x: 0, y: 0.02, z: 107.8}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.34333, z: 0.45}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\u1EA7u \u0111\xE1 C\u1ED5ng H\u1EADu (B\u1EAFc)"
+    fileName: duongdi_cau.glb
+    enabled: 1
+    position: {x: 0, y: 0.025, z: 119.3}
+    eulerRotation: {x: 0, y: -90, z: 0}
+    targetSizeMeters: 20.6
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.6, z: 0.56}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "\u0110\u01B0\u1EDDng \u0111i ngang s\xE1t b\u1EDD t\u01B0\u1EDDng (\u0110\xE3 c\u1EAFt ph\u1EB3ng & v\xE1 k\xEDn m\u1EB7t c\u1EAFt trong Blender)"
+    fileName: duongdi_ngang.glb
+    enabled: 1
+    position: {x: 0, y: 0.02, z: -3.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.34333, z: 0.45}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\u1EA7u \u0111\xE1 lan can b\u1EAFc qua s\xF4ng d\u1EABn th\u1EB3ng v\xE0o C\u1ED5ng Th\xE0nh (\u0110\xE3 c\u1EAFt ph\u1EB3ng & \u0111\xF3ng n\u1EAFp 2 \u0111\u1EA7u c\u1EA7u trong Blender)"
+    fileName: duongdi_cau.glb
+    enabled: 1
+    position: {x: 0, y: 0.025, z: -15.3}
+    eulerRotation: {x: 0, y: 90, z: 0}
+    targetSizeMeters: 20.6
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.6, z: 0.56}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "\u0110\u01B0\u1EDDng \u0111i ngang b\u1EDD s\xF4ng ch\u1ED7 Xe Kh\xE1ch (N\u1ED1i kh\xEDt ch\u1EEF L 90 \u0111\u1ED9 \u0111\u1ED3ng cao \u0111\u1ED9 v\u1EDBi \u0111\u1EA7u c\u1EA7u trong Blender)"
+    fileName: duongdi_ngang.glb
+    enabled: 1
+    position: {x: 0, y: 0.02, z: -26.8}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.34333, z: 0.45}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "M\u1EB7t \u0111\u01B0\u1EDDng \u0111\xE1 l\xE1t m\u1EDF r\u1ED9ng ch\u1ED7 Xe Kh\xE1ch ch\u1EA1y (\u0110\xE3 c\u1EAFt ph\u1EB3ng lan can & v\xE1 k\xEDn trong Blender)"
+    fileName: duongdi_san.glb
+    enabled: 1
+    position: {x: 0, y: 0.015, z: -33.2}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.34333, z: 0.55}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "S\xE2n n\u1EC1n g\u1EA1ch \u0111\xE1 ph\xEDa sau C\u1ED5ng Th\xE0nh 1 (Gi\u1ED1ng n\u1EC1n g\u1EA1ch \u1EDF \u0111\u01B0\u1EDDng \u0111i)"
+    fileName: duongdi_san.glb
+    enabled: 1
+    position: {x: 0, y: 0.018, z: 3.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.34333, z: 0.65}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "S\xE2n n\u1EC1n g\u1EA1ch \u0111\xE1 ph\xEDa sau C\u1ED5ng Th\xE0nh 2 (Tr\u1EA3i r\u1ED9ng v\xE0o trong s\xE2n th\xE0nh)"
+    fileName: duongdi_san.glb
+    enabled: 1
+    position: {x: 0, y: 0.018, z: 11.5}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.34333, z: 0.65}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "S\xE2n n\u1EC1n g\u1EA1ch \u0111\xE1 Qu\u1EA3ng tr\u01B0\u1EDDng \u0110\xE0i T\u01B0\u1EDFng Ni\u1EC7m 3 (D\u1ECDc tr\u1EE5c b\u1ED3n hoa 1)"
+    fileName: duongdi_san.glb
+    enabled: 1
+    position: {x: 0, y: 0.018, z: 19.2}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 0.55, y: 0.34333, z: 0.65}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "S\xE2n n\u1EC1n g\u1EA1ch \u0111\xE1 Qu\u1EA3ng tr\u01B0\u1EDDng \u0110\xE0i T\u01B0\u1EDFng Ni\u1EC7m 4 (D\u1ECDc tr\u1EE5c b\u1ED3n hoa 2)"
+    fileName: duongdi_san.glb
+    enabled: 1
+    position: {x: 0, y: 0.018, z: 26.9}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 0.55, y: 0.34333, z: 0.65}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "S\xE2n n\u1EC1n g\u1EA1ch \u0111\xE1 Qu\u1EA3ng tr\u01B0\u1EDDng Trung T\xE2m 5 (M\u1EDF r\u1ED9ng tr\u01B0\u1EDBc \u0110\xE0i t\u01B0\u1EDFng ni\u1EC7m)"
+    fileName: duongdi_san.glb
+    enabled: 1
+    position: {x: 0, y: 0.018, z: 34.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 0.85, y: 0.34333, z: 0.72}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "S\xE2n n\u1EC1n g\u1EA1ch \u0111\xE1 Qu\u1EA3ng tr\u01B0\u1EDDng Trung T\xE2m 6 (S\xE2n r\u1ED9ng tr\u01B0\u1EDBc \u0110\xE0i t\u01B0\u1EDFng ni\u1EC7m)"
+    fileName: duongdi_san.glb
+    enabled: 1
+    position: {x: 0, y: 0.018, z: 43.4}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 0.95, y: 0.34333, z: 0.72}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "S\xE2n n\u1EC1n g\u1EA1ch \u0111\xE1 Qu\u1EA3ng tr\u01B0\u1EDDng Trung T\xE2m 7 (D\u01B0\u1EDBi ch\xE2n \u0110\xE0i t\u01B0\u1EDFng ni\u1EC7m)"
+    fileName: duongdi_san.glb
+    enabled: 1
+    position: {x: 0, y: 0.018, z: 52}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 36
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 0.34333, z: 0.78}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "B\u1ED3n hoa tr\u1EE5c ch\xEDnh Qu\u1EA3ng tr\u01B0\u1EDDng 1 (Vi\u1EC1n \u0111\xE1 tr\u1EAFng + c\xE2y xanh c\u1EAFt t\u1EC9a gi\u1EEFa l\u1ED1i \u0111i)"
+    fileName: bonhoa_quangtruong.glb
+    enabled: 1
+    position: {x: 0, y: 0.02, z: 12.5}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 6.4
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "B\u1ED3n hoa tr\u1EE5c ch\xEDnh Qu\u1EA3ng tr\u01B0\u1EDDng 2 (Vi\u1EC1n \u0111\xE1 tr\u1EAFng + c\xE2y xanh c\u1EAFt t\u1EC9a gi\u1EEFa l\u1ED1i \u0111i)"
+    fileName: bonhoa_quangtruong.glb
+    enabled: 1
+    position: {x: 0, y: 0.02, z: 22}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 6.4
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "Th\u1EA3m g\u1EA1ch \u0111\u1ECF B\xE1t Tr\xE0ng trung t\xE2m d\u1EABn th\u1EB3ng l\xEAn ch\xE2n \u0110\xE0i T\u01B0\u1EDFng Ni\u1EC7m (Nh\u01B0 \u1EA3nh th\u1EF1c t\u1EBF)"
+    fileName: san_gachdo.glb
+    enabled: 1
+    position: {x: 0, y: 0.055, z: 36.5}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 19.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 0
+    colliderKind: 1
+    trimMode: 0
+  - label: "\u0110\xE0i T\u01B0\u1EDFng Ni\u1EC7m Trung T\xE2m Th\xE0nh C\u1ED5 Qu\u1EA3ng Tr\u1ECB (Cu\u1ED1i tr\u1EE5c Qu\u1EA3ng tr\u01B0\u1EDDng ch\xEDnh, nh\xECn th\u1EB3ng qua v\xF2m c\u1ED5ng)"
+    fileName: daituongniem.glb
+    enabled: 1
+    position: {x: 0, y: 0.02, z: 52}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 19.3
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 2
+    trimMode: 0
+  - label: "Khu Nh\xE0 B\u1EA3o T\xE0ng & Nh\xE0 \u0110\xF3n Ti\u1EBFp Th\xE0nh C\u1ED5 Qu\u1EA3ng Tr\u1ECB (M\xE1i ng\xF3i \u0111\u1ECF 3 kh\u1ED1i b\xEAn ph\u1EA3i sau C\u1ED5ng Th\xE0nh)"
+    fileName: baotang_thanhco.glb
+    enabled: 1
+    position: {x: 27.5, y: 0.02, z: 16.5}
+    eulerRotation: {x: 0, y: 180, z: 0}
+    targetSizeMeters: 30.7
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "Ch\xF2i ngh\u1EC9 m\xE1i xanh c\xF4ng vi\xEAn b\xEAn tr\xE1i sau C\u1ED5ng Th\xE0nh"
+    fileName: choinghi.glb
+    enabled: 1
+    position: {x: -14.5, y: 0.02, z: 8.2}
+    eulerRotation: {x: 0, y: 15, z: 0}
+    targetSizeMeters: 5.4
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "Xe kh\xE1ch \u0111o\xE0n tham quan \u0111\u1ED7 tr\xEAn \u0111\u01B0\u1EDDng \u0111\u1EA7u c\u1EA7u (4 b\xE1nh xe 3D tr\xF2n 360 \u0111\u1ED9 gi\u1ED1ng h\u1EC7t nhau)"
+    fileName: xekhach.glb
+    enabled: 1
+    position: {x: 1.5, y: 0.34, z: -28}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 11.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD s\xF4ng c\u1EA1nh c\u1EA7u (B\xEAn ph\u1EA3i 1)"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: 6.5, y: 0, z: -24.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD s\xF4ng c\u1EA1nh xe kh\xE1ch (B\xEAn ph\u1EA3i 2)"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: 12, y: 0, z: -24.8}
+    eulerRotation: {x: 0, y: 40, z: 0}
+    targetSizeMeters: 7.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD s\xF4ng (B\xEAn ph\u1EA3i 3)"
+    fileName: cay3.glb
+    enabled: 1
+    position: {x: 17.5, y: 0, z: -24.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD s\xF4ng \u0111\u1EA7u c\u1EA7u (B\xEAn tr\xE1i 1)"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: -6.5, y: 0, z: -24.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD s\xF4ng (B\xEAn tr\xE1i 2)"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: -12, y: 0, z: -24.8}
+    eulerRotation: {x: 0, y: -40, z: 0}
+    targetSizeMeters: 7.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD s\xF4ng (B\xEAn tr\xE1i 3)"
+    fileName: cay3.glb
+    enabled: 1
+    position: {x: -17.5, y: 0, z: -24.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD h\xE0o trong (Tr\xE1i 1)"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: -11, y: 0, z: 4.5}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD h\xE0o trong (Tr\xE1i 2)"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: -21, y: 0, z: 3.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD h\xE0o trong (Tr\xE1i 3)"
+    fileName: cay3.glb
+    enabled: 1
+    position: {x: -31, y: 0, z: 3.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7.2
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD h\xE0o trong (Ph\u1EA3i 1)"
+    fileName: cay3.glb
+    enabled: 1
+    position: {x: 12, y: 0, z: 4.2}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD h\xE0o trong (Ph\u1EA3i 2)"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: 22, y: 0, z: 3.6}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 6.8
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD h\xE0o trong (Ph\u1EA3i 3)"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: 33, y: 0, z: 3.6}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD s\xF4ng ngo\xE0i (Ph\u1EA3i 4)"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: 24, y: 0, z: -24.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 8
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD s\xF4ng ngo\xE0i (Ph\u1EA3i 5)"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: 31, y: 0, z: -24.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7.6
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD s\xF4ng ngo\xE0i (Tr\xE1i 4)"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: -24, y: 0, z: -24.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 8
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y xanh b\u1EDD s\xF4ng ngo\xE0i (Tr\xE1i 5)"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: -31, y: 0, z: -24.8}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 7.6
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y d\u1EEBa Qu\u1EA3ng Tr\u1ECB (Tr\xE1i - H\xE0ng 1 #1)"
+    fileName: caydua.glb
+    enabled: 1
+    position: {x: -18.5, y: 0, z: 11.5}
+    eulerRotation: {x: 0, y: 15, z: 0}
+    targetSizeMeters: 10.8
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y d\u1EEBa Qu\u1EA3ng Tr\u1ECB (Tr\xE1i - H\xE0ng 1 #2)"
+    fileName: caydua.glb
+    enabled: 1
+    position: {x: -24, y: 0, z: 11}
+    eulerRotation: {x: 0, y: 75, z: 0}
+    targetSizeMeters: 11.4
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y d\u1EEBa Qu\u1EA3ng Tr\u1ECB (Tr\xE1i - H\xE0ng 1 #3)"
+    fileName: caydua.glb
+    enabled: 1
+    position: {x: -29.5, y: 0, z: 11.8}
+    eulerRotation: {x: 0, y: 140, z: 0}
+    targetSizeMeters: 10.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y d\u1EEBa Qu\u1EA3ng Tr\u1ECB (Tr\xE1i - H\xE0ng 1 #4)"
+    fileName: caydua.glb
+    enabled: 1
+    position: {x: -35, y: 0, z: 11.2}
+    eulerRotation: {x: 0, y: 210, z: 0}
+    targetSizeMeters: 11.2
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y d\u1EEBa Qu\u1EA3ng Tr\u1ECB (Tr\xE1i - H\xE0ng 1 #5)"
+    fileName: caydua.glb
+    enabled: 1
+    position: {x: -40.5, y: 0, z: 11.6}
+    eulerRotation: {x: 0, y: 295, z: 0}
+    targetSizeMeters: 10.6
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y d\u1EEBa Qu\u1EA3ng Tr\u1ECB (Tr\xE1i - H\xE0ng 2 #1)"
+    fileName: caydua.glb
+    enabled: 1
+    position: {x: -21, y: 0, z: 17.5}
+    eulerRotation: {x: 0, y: 45, z: 0}
+    targetSizeMeters: 11
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y d\u1EEBa Qu\u1EA3ng Tr\u1ECB (Tr\xE1i - H\xE0ng 2 #2)"
+    fileName: caydua.glb
+    enabled: 1
+    position: {x: -27, y: 0, z: 18}
+    eulerRotation: {x: 0, y: 165, z: 0}
+    targetSizeMeters: 10.2
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y d\u1EEBa Qu\u1EA3ng Tr\u1ECB (Tr\xE1i - H\xE0ng 2 #3)"
+    fileName: caydua.glb
+    enabled: 1
+    position: {x: -33, y: 0, z: 17.2}
+    eulerRotation: {x: 0, y: 250, z: 0}
+    targetSizeMeters: 11.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y d\u1EEBa Qu\u1EA3ng Tr\u1ECB (Tr\xE1i - H\xE0ng 2 #4)"
+    fileName: caydua.glb
+    enabled: 1
+    position: {x: -39, y: 0, z: 18.2}
+    eulerRotation: {x: 0, y: 320, z: 0}
+    targetSizeMeters: 10.8
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y c\xF4ng vi\xEAn b\xEAn tr\xE1i tr\u1EE5c ch\xEDnh 1"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: -13.5, y: 0, z: 19}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 8.8
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y c\xF4ng vi\xEAn b\xEAn tr\xE1i tr\u1EE5c ch\xEDnh 2"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: -17, y: 0, z: 28.5}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 9.2
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y c\xF4ng vi\xEAn b\xEAn tr\xE1i tr\u1EE5c ch\xEDnh 3"
+    fileName: cay3.glb
+    enabled: 1
+    position: {x: -26.5, y: 0, z: 31}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 9.5
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y c\xF4ng vi\xEAn b\xEAn tr\xE1i tr\u1EE5c ch\xEDnh 4"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: -19.5, y: 0, z: 40}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 9
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y c\xF4ng vi\xEAn b\xEAn tr\xE1i tr\u1EE5c ch\xEDnh 5"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: -31, y: 0, z: 44}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 9.6
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y c\xF4ng vi\xEAn b\xEAn ph\u1EA3i (sau B\u1EA3o t\xE0ng) 1"
+    fileName: cay3.glb
+    enabled: 1
+    position: {x: 16.5, y: 0, z: 32}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 9
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y c\xF4ng vi\xEAn b\xEAn ph\u1EA3i (sau B\u1EA3o t\xE0ng) 2"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: 27, y: 0, z: 36}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 9.4
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y c\xF4ng vi\xEAn b\xEAn ph\u1EA3i (sau B\u1EA3o t\xE0ng) 3"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: 38, y: 0, z: 34}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 9
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "C\xE2y c\xF4ng vi\xEAn b\xEAn ph\u1EA3i \u0110\xE0i t\u01B0\u1EDFng ni\u1EC7m"
+    fileName: cay3.glb
+    enabled: 1
+    position: {x: 21.5, y: 0, z: 46.5}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 9.2
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "R\u1EB7ng c\xE2y n\u1EC1n sau \u0110\xE0i t\u01B0\u1EDFng ni\u1EC7m (Tr\xE1i ngo\xE0i)"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: -24, y: 0, z: 57}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 10.2
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "R\u1EB7ng c\xE2y n\u1EC1n sau \u0110\xE0i t\u01B0\u1EDFng ni\u1EC7m (Tr\xE1i gi\u1EEFa)"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: -14.5, y: 0, z: 64.5}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 10.8
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "R\u1EB7ng c\xE2y n\u1EC1n sau \u0110\xE0i t\u01B0\u1EDFng ni\u1EC7m (Ch\xEDnh gi\u1EEFa)"
+    fileName: cay3.glb
+    enabled: 1
+    position: {x: 0, y: 0, z: 67.5}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 11.2
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "R\u1EB7ng c\xE2y n\u1EC1n sau \u0110\xE0i t\u01B0\u1EDFng ni\u1EC7m (Ph\u1EA3i gi\u1EEFa)"
+    fileName: cay2.glb
+    enabled: 1
+    position: {x: 14.5, y: 0, z: 64.5}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 10.8
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "R\u1EB7ng c\xE2y n\u1EC1n sau \u0110\xE0i t\u01B0\u1EDFng ni\u1EC7m (Ph\u1EA3i ngo\xE0i)"
+    fileName: cay.glb
+    enabled: 1
+    position: {x: 24, y: 0, z: 57}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 10.2
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "Sinh vi\xEAn tham quan 1 (D\u1EABn \u0111\u1EA7u \u0111o\xE0n - ngay \u0111\u1EA7u c\u1EA7u g\u1EA7n xe kh\xE1ch)"
+    fileName: nam1.glb
+    enabled: 1
+    position: {x: -0.45, y: 0.168, z: -22.2}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 1.75
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "Sinh vi\xEAn tham quan 2 (\u0110i h\xE0ng 2 b\xEAn ph\u1EA3i - g\u1EA7n xe kh\xE1ch)"
+    fileName: nu1.glb
+    enabled: 1
+    position: {x: 0.55, y: 0.168, z: -23}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 1.65
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "Sinh vi\xEAn tham quan 3 (\u0110i h\xE0ng 3 b\xEAn tr\xE1i - g\u1EA7n xe kh\xE1ch)"
+    fileName: nam2.glb
+    enabled: 1
+    position: {x: -0.35, y: 0.168, z: -23.9}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 1.75
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "Sinh vi\xEAn tham quan 4 (\u0110i h\xE0ng 4 b\xEAn ph\u1EA3i - s\xE1t l\u1EC1 xe kh\xE1ch)"
+    fileName: nu2.glb
+    enabled: 1
+    position: {x: 0.65, y: 0.168, z: -24.7}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 1.65
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  - label: "Sinh vi\xEAn tham quan 5 (V\u1EEBa b\u01B0\u1EDBc xu\u1ED1ng ngay s\xE1t c\u1EEDa xe kh\xE1ch)"
+    fileName: nam3.glb
+    enabled: 1
+    position: {x: -0.1, y: 0.168, z: -25.6}
+    eulerRotation: {x: 0, y: 0, z: 0}
+    targetSizeMeters: 1.75
+    scale: 1
+    axisScaleMultiplier: {x: 1, y: 1, z: 1}
+    sitOnGround: 1
+    colliderKind: 1
+    trimMode: 0
+  playOpeningOnStart: 1
+  busStartDelay: 0.4
+  busAcceleration: 4
+  busMaxSpeed: 12
+  crowdWalkSpeed: 2.2
+  titleLandingCenter: {x: 0, y: 3.8, z: -7.2}
+  letterDropHeight: 14
+  letterDropDuration: 0.4
+  letterStaggerDelay: 0.13
+  cameraShakeIntensity: 0.2
+  skyZenithColor: {r: 0.66, g: 0.78, b: 0.87, a: 1}
+  skyHorizonColor: {r: 0.86, g: 0.9, b: 0.93, a: 1}
+  skyCloudWispColor: {r: 0.95, g: 0.97, b: 0.99, a: 1}
+  atmosphereBackgroundColor: {r: 0.18, g: 0.21, b: 0.24, a: 1}
+  ambientSkyTint: {r: 0.62, g: 0.65, b: 0.68, a: 1}
+  groundGrassTint: {r: 0.24, g: 0.31, b: 0.22, a: 1}
+  riverWaterTint: {r: 0.08, g: 0.24, b: 0.27, a: 1}
+--- !u!4 &744904448
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 744904446}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &799059046
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 799059049}
+  - component: {fileID: 799059048}
+  - component: {fileID: 799059047}
+  m_Layer: 0
+  m_Name: Hai
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &799059047
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 799059046}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1efa46d730d26402ea92c1c0820f03be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RETURN72.Player.PlayerController
+  inputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  walkSpeed: 2
+  runSpeed: 5
+  crouchSpeed: 1.25
+  carrySpeed: 1.45
+  rotationSpeed: 720
+  jumpHeight: 1.2
+  gravity: -20
+  groundedStick: -2
+  standingHeight: 1.8
+  crouchingHeight: 1.15
+  cameraTransform: {fileID: 0}
+--- !u!143 &799059048
+CharacterController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 799059046}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Height: 1.8
+  m_Radius: 0.3
+  m_SlopeLimit: 45
+  m_StepOffset: 0.3
+  m_SkinWidth: 0.08
+  m_MinMoveDistance: 0.001
+  m_Center: {x: 0, y: 0.9, z: 0}
+--- !u!4 &799059049
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 799059046}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.2, y: 0.1, z: -20}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1495514957
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1495514959}
+  - component: {fileID: 1495514958}
+  - component: {fileID: 1495514960}
+  m_Layer: 0
+  m_Name: Directional Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!108 &1495514958
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1495514957}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 1
+  m_Color: {r: 0.98, g: 0.97, b: 0.94, a: 1}
+  m_Intensity: 1.12
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.802082
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 0.8
+    m_Bias: 0.005
+    m_NormalBias: 0.01
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &1495514959
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1495514957}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.37559485, y: -0.25372553, z: 0.107700095, w: 0.8848461}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1495514960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1495514957}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!1 &2098917627
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2098917630}
+  - component: {fileID: 2098917629}
+  - component: {fileID: 2098917628}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!81 &2098917628
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2098917627}
+  m_Enabled: 1
+--- !u!20 &2098917629
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2098917627}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.86, g: 0.9, b: 0.93, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &2098917630
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2098917627}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.121702336, y: 0.051945858, z: -0.0063781496, w: 0.9911859}
+  m_LocalPosition: {x: -4.5, y: 7.5, z: -38.5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 1495514959}
+  - {fileID: 799059049}
+  - {fileID: 744904448}
+  - {fileID: 2098917630}

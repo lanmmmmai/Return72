@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84703551cb9074ca99f9f374ffeb8ebf, type: 3}
+  m_Name: MP_04_GocDongBac
+  m_EditorClassIdentifier: Assembly-CSharp::RETURN72.Narrative.MemoryPointSO
+  pointCode: MP-04
+  title: "G\xF3c \u0110\xF4ng B\u1EAFc Th\xE0nh c\u1ED5"
+  kind: 0
+  targetAct: 3
+  cutsceneId: Act3_GocDongBac
+  isReconstruction: 0
+  echoReturnDelaySeconds: 65
+  inscription: 

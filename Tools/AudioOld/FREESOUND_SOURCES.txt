@@ -1,0 +1,9 @@
+Âm thanh từ Freesound (https://freesound.org), tất cả giấy phép CC0 1.0 (không bắt buộc ghi công).
+Bản tải về là bản preview OGG chất lượng cao của Freesound.
+
+step_stone.ogg <- "FX_005_footstep_stone_l.wav" của d00121058, https://freesound.org/people/d00121058/sounds/390764/  sha256=dbb72347bde1ff5a556ec9ea66beaa557b5d1fb9df052c464643cce4ea170000
+step_grass.ogg <- "Footstep_Grass_3.wav" của GiocoSound, https://freesound.org/people/GiocoSound/sounds/421129/  sha256=736aa5baf85d8b7347479aa909eee337f50faf3f1f47948482d367fc537cf8e5
+step_mud.ogg <- "Footsteps_Mud_Single_03.wav" của BenDrain, https://freesound.org/people/BenDrain/sounds/488082/  sha256=c7041f6fad85c22857e521b8b53a5e6a36bcf45562be3fc6263ca87616211be5
+relic_pickup.ogg <- "2022-01-14-crystal-bell-08.flac" của arseniiv, https://freesound.org/people/arseniiv/sounds/614832/  sha256=dc1b0954e849b8a0f76b63ce9eff483f02cd86b20f6a31cae169614fb7a4e957
+era_echo.ogg <- "Bell 03" của ganapataye, https://freesound.org/people/ganapataye/sounds/390200/  sha256=b2039f04821bc9c9f209659906f7d3590e5d9ca3ac9622edad939d51f961707a
+plane_flyby.ogg <- "Airplane Flyby" của oscaraudiogeek, https://freesound.org/people/oscaraudiogeek/sounds/431206/  sha256=0732024cb85852742d64e276baac8b5a4baafaa3ffccfec05006404fcda5f7eb

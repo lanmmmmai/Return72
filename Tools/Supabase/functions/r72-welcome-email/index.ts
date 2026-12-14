@@ -1,0 +1,56 @@
+// Hàm Supabase (Edge Function) gửi thư "Tài khoản đã được tạo" khi có tài khoản MỚI đăng ký bằng Google/Facebook.
+// Được gọi từ trigger r72_on_auth_user_created trên bảng auth.users (xem deploy_welcome_email.py), không gọi từ game.
+// File index.ts được tạo từ file này bởi deploy_welcome_email.py (chèn mẫu thư 07_chao_mung_tai_khoan_moi.html).
+// Secrets cần có: R72_HOOK_SECRET (script tự đặt), GMAIL_USER và GMAIL_APP_PASSWORD (bạn tự đặt trong Dashboard).
+import { SMTPClient } from "https://deno.land/x/denomailer@1.6.0/mod.ts";
+
+const TEMPLATE_HTML: string = "<!DOCTYPE html>\n<html lang=\"vi\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name=\"color-scheme\" content=\"dark light\">\n<meta name=\"supported-color-schemes\" content=\"dark light\">\n<title>Chào mừng tài khoản mới (Google/Facebook)</title>\n</head>\n<body style=\"margin:0;padding:0;background:#141816;\">\n<div style=\"display:none;max-height:0;overflow:hidden;opacity:0;\">Tài khoản RETURN 72 của bạn đã được tạo bằng {{PROVIDER}}.</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"background:#141816;\">\n<tr><td align=\"center\" style=\"padding:24px 12px;\">\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:600px;font-family:Arial,Helvetica,sans-serif;background:#1f2523;border:1px solid #4a4e47;\">\n<tr><td><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td valign=\"bottom\" style=\"padding:0 24px 10px;font-family:Arial,Helvetica,sans-serif;\"><img src=\"https://zqwqtlhuovleggoqiode.supabase.co/storage/v1/object/public/email-assets/return72_logo_mail.png\" width=\"150\" height=\"87\" alt=\"RETURN 72\" style=\"display:block;width:150px;height:auto;border:0;outline:none;font-size:22px;font-weight:bold;color:#556B2F;\"></td><td align=\"right\" valign=\"bottom\" style=\"padding:0 24px 10px;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:12px;color:#9a9a92;padding-bottom:4px;\">Loại thư</div><div style=\"font-size:14px;font-weight:bold;color:#e8e5da;\">#TAI-KHOAN-MOI</div></td></tr><tr><td style=\"font-size:0;line-height:0;height:16px;border-bottom:1px solid #4a4e47;\">&nbsp;</td><td style=\"font-size:0;line-height:0;height:16px;background:#556B2F;\">&nbsp;</td></tr></table></td></tr>\n<tr><td style=\"background:#2a302d;padding:36px 24px 34px;text-align:center;font-family:Arial,Helvetica,sans-serif;\"><table role=\"presentation\" align=\"center\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td align=\"center\" valign=\"middle\" width=\"64\" height=\"64\" style=\"width:64px;height:64px;border-radius:32px;background:#4f8f3a;color:#FFFFFF;font-size:34px;font-weight:bold;font-family:Arial,Helvetica,sans-serif;line-height:64px;\">&#10003;</td></tr></table><div style=\"font-size:24px;font-weight:bold;color:#d9bf80;padding:22px 0 12px;\">Tài khoản đã được tạo</div><div style=\"font-size:13px;line-height:22px;color:#e8e5da;\">Xin chào <b>{{NAME}}</b></div><div style=\"font-size:13px;line-height:22px;color:#e8e5da;\">Bạn đã đăng ký RETURN 72 bằng {{PROVIDER}}</div></td></tr>\n<tr><td style=\"padding:18px 24px 18px;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:13px;font-weight:bold;letter-spacing:2px;color:#e8e5da;padding-bottom:10px;\">THÔNG TIN TÀI KHOẢN</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td valign=\"top\" style=\"padding:12px 0;border-bottom:1px solid #4a4e47;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:14px;font-weight:bold;color:#9a9a92;text-transform:uppercase;\">Tài khoản</div><div style=\"font-size:11px;color:#9a9a92;padding-top:6px;\">Đăng nhập bằng {{PROVIDER}}</div></td><td align=\"right\" valign=\"top\" style=\"padding:12px 0;border-bottom:1px solid #4a4e47;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:11px;color:#9a9a92;\">Email</div><div style=\"font-size:14px;font-weight:bold;color:#e8e5da;padding-top:8px;\">{{EMAIL}}</div></td></tr><tr><td valign=\"top\" style=\"padding:12px 0;border-bottom:1px solid #4a4e47;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:14px;font-weight:bold;color:#9a9a92;text-transform:uppercase;\">Nhân vật</div><div style=\"font-size:11px;color:#9a9a92;padding-top:6px;\">Đặt tên khi vào sảnh chờ</div></td><td align=\"right\" valign=\"top\" style=\"padding:12px 0;border-bottom:1px solid #4a4e47;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:11px;color:#9a9a92;\">Trạng thái</div><div style=\"font-size:14px;font-weight:bold;color:#e8e5da;padding-top:8px;\"><span style=\"color:#4f8f3a;\">Sẵn sàng nhập ngũ</span></div></td></tr><tr><td valign=\"top\" style=\"padding:12px 0;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:14px;font-weight:bold;color:#9a9a92;text-transform:uppercase;\">Ngày tạo</div><div style=\"font-size:11px;color:#9a9a92;padding-top:6px;\">Giờ Việt Nam</div></td><td align=\"right\" valign=\"top\" style=\"padding:12px 0;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:11px;color:#9a9a92;\">Thời điểm</div><div style=\"font-size:14px;font-weight:bold;color:#e8e5da;padding-top:8px;\">{{CREATED_AT}}</div></td></tr></table><div style=\"border-top:1px solid #4a4e47;margin-top:12px;padding-top:16px;text-align:right;font-size:17px;font-weight:bold;color:#e8e5da;\">Bước tiếp theo: vào sảnh và chọn tên nhân vật</div></td></tr>\n<tr><td style=\"background:#2a302d;padding:22px 24px 24px;\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td valign=\"top\" width=\"50%\" style=\"padding-right:12px;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:12px;font-weight:bold;color:#e8e5da;\">LẦN SAU ĐĂNG NHẬP</div><div style=\"font-size:12px;line-height:17px;color:#e8e5da;padding-top:10px;\">Bấm nút <b>Đăng nhập {{PROVIDER}}</b> trong game.</div><div style=\"font-size:12px;line-height:17px;color:#e8e5da;padding-top:10px;\">Không cần mật khẩu riêng cho RETURN 72.</div></td><td valign=\"top\" width=\"50%\" style=\"padding-left:12px;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:12px;font-weight:bold;color:#e8e5da;\">KHÔNG PHẢI BẠN?</div><div style=\"font-size:12px;line-height:17px;color:#e8e5da;padding-top:10px;\">Có người đã dùng tài khoản {{PROVIDER}} của bạn để vào game.</div><div style=\"font-size:12px;line-height:17px;color:#e8e5da;padding-top:10px;\">Hãy đổi mật khẩu {{PROVIDER}} ngay.</div></td></tr></table></td></tr>\n<tr><td style=\"padding:20px 24px 22px;text-align:center;border-bottom:1px solid #4a4e47;\"><a href=\"https://lanmmmmai.itch.io/return-72\" style=\"display:inline-block;background:#556B2F;border-radius:3px;padding:12px 28px;font-size:18px;font-weight:bold;color:#FFFFFF;text-decoration:none;font-family:Arial,Helvetica,sans-serif;\">&#9654;&nbsp;Mở game và vào trận</a><div style=\"font-size:11px;color:#9a9a92;padding-top:10px;\">Nút không bấm được? Mở link: <a href=\"https://lanmmmmai.itch.io/return-72\" style=\"color:#556B2F;word-break:break-all;\">https://lanmmmmai.itch.io/return-72</a></div></td></tr>\n<tr><td style=\"padding:24px 24px 28px;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:14px;font-weight:bold;color:#e8e5da;padding-bottom:6px;\">Về RETURN 72</div><div style=\"font-size:12px;line-height:18px;color:#e8e5da;padding-top:8px;\">&bull; Hành trình bốn hồi qua hai thời không: hôm nay và mùa hè năm 1972.</div><div style=\"font-size:12px;line-height:18px;color:#e8e5da;padding-top:8px;\">&bull; Thu thập kỷ vật, mở khóa danh hiệu và cấp bậc chiến sĩ.</div><div style=\"font-size:12px;line-height:18px;color:#e8e5da;padding-top:8px;\">&bull; Tưởng nhớ những người đã ngã xuống tại Thành cổ Quảng Trị.</div></td></tr>\n<tr><td style=\"background:#2a302d;border-top:1px solid #4a4e47;padding:28px 24px 26px;text-align:center;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:16px;font-weight:bold;letter-spacing:1px;color:#d9bf80;\">RETURN 72</div><div style=\"font-size:12px;line-height:20px;color:#9a9a92;padding-top:14px;\">81 ngày đêm Thành cổ Quảng Trị &middot; 28/6 &ndash; 16/9/1972</div><div style=\"font-size:12px;color:#9a9a92;padding-top:18px;\">&copy; 2026 RETURN 72. Đồ án trò chơi.</div><div style=\"font-size:12px;line-height:20px;color:#9a9a92;padding-top:18px;\">Thư được gửi tự động, vui lòng không trả lời.</div><div style=\"font-size:10px;line-height:15px;color:#77786f;padding-top:14px;\">Thư này chỉ gửi một lần, khi tài khoản RETURN 72 được tạo bằng {{PROVIDER}}.</div></td></tr>\n\n</table>\n</td></tr>\n</table>\n</body>\n</html>\n";
+const TEMPLATE_SUBJECT: string = "Chào mừng {{NAME}} đến với RETURN 72";
+
+const json = (body: unknown, status = 200) =>
+  new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } });
+
+const esc = (s: string) =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+
+Deno.serve(async (req) => {
+  const secret = Deno.env.get("R72_HOOK_SECRET") ?? "";
+  if (!secret || req.headers.get("x-r72-hook") !== secret) return json({ error: "forbidden" }, 403);
+
+  let p: { email?: string; name?: string; provider?: string; created_at?: string; dry_run?: boolean };
+  try { p = await req.json(); } catch { return json({ error: "bad json" }, 400); }
+
+  const email = (p.email ?? "").trim().toLowerCase();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || email.endsWith("@users.return72.app")) {
+    return json({ skipped: "no deliverable email" });
+  }
+  const provider = p.provider === "facebook" ? "Facebook" : "Google";
+  const name = (p.name ?? "").trim().slice(0, 60) || email.split("@")[0];
+  const when = new Date(p.created_at ?? Date.now()).toLocaleString("vi-VN", {
+    timeZone: "Asia/Ho_Chi_Minh", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit",
+  });
+
+  const fill = (t: string, html: boolean) => {
+    const v = (s: string) => (html ? esc(s) : s.replace(/[\r\n]+/g, " "));
+    return t.replaceAll("{{NAME}}", v(name)).replaceAll("{{EMAIL}}", v(email))
+            .replaceAll("{{PROVIDER}}", v(provider)).replaceAll("{{CREATED_AT}}", v(when));
+  };
+  const html = fill(TEMPLATE_HTML, true);
+  const subject = fill(TEMPLATE_SUBJECT, false);
+  if (p.dry_run) return json({ dry_run: true, to: email, subject, html_length: html.length, unfilled: /\{\{[A-Z_]+\}\}/.test(html) });
+
+  const user = (Deno.env.get("GMAIL_USER") ?? "").trim(), pass = (Deno.env.get("GMAIL_APP_PASSWORD") ?? "").replace(/\s+/g, "");
+  if (!user || !pass) return json({ error: "missing GMAIL_USER / GMAIL_APP_PASSWORD secrets" }, 500);
+
+  const client = new SMTPClient({
+    connection: { hostname: "smtp.gmail.com", port: 465, tls: true, auth: { username: user, password: pass } },
+  });
+  try {
+    await client.send({ from: `RETURN 72 <${user}>`, to: email, subject, html, content: "auto" });
+  } catch (e) {
+    return json({ error: "smtp failed", detail: String(e).slice(0, 300) }, 502);
+  } finally {
+    try { await client.close(); } catch (_) { /* kết nối chưa mở được */ }
+  }
+  return json({ sent: true, to: email });
+});

@@ -1,0 +1,5 @@
+Âm thanh từ SFXMint (https://sfxmint.com), giấy phép CC0 1.0.
+
+amb_present.wav <- https://sfxmint.com/sounds/river-ambience-01  sha256=501e349907d8fe38942882f781ece039d88bcb7707f163b0966f120189e24a55
+amb_1972.wav <- https://sfxmint.com/sounds/battlefield-ambience-07  sha256=96b55c12145f66c34c1a65b88b55cb5e01a20a7d0461d5e811f6869bbc2109f3
+artillery_distant.wav <- https://sfxmint.com/sounds/artillery-06  sha256=8804742f74e9530bbb7a387aa14ef63a50a171fd5f16add37b68713b2a50a956

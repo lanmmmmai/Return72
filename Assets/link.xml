@@ -1,0 +1,5 @@
+<!-- Giữ lại các lớp mà game thêm lúc chạy (AddComponent) để bản web/iOS không bị cắt bỏ khi build.
+     Bản web báo "Can't add component because class 'SphereCollider' doesn't exist" khi thiếu file này. -->
+<linker>
+  <assembly fullname="UnityEngine.PhysicsModule" preserve="all"/>
+</linker>
