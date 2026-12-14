@@ -54,9 +54,9 @@ namespace RETURN72.Dev
         private static readonly Shot[] Shots =
         {
             new Shot { Code = "V00-1", Act = 1, Date = "28/6/1972", Text = "Lam Sơn 72 mở màn",
-                Cam = Dolly(new Vector3(84f, 2.6f, 30f), new Vector3(74f, 9f, 44f), new Vector3(46f, 3f, 50f), new Vector3(44f, 2f, 52f)) },
+                Cam = Dolly(new Vector3(92f, 3.8f, 32f), new Vector3(84f, 8.2f, 40f), new Vector3(58f, 2.4f, 51f), new Vector3(54f, 1.8f, 52f)) },
             new Shot { Code = "V00-2", Act = 1, Date = "3–6/7/1972", Text = "Lực lượng tiến công áp sát ngoại vi thị xã",
-                Cam = Dolly(new Vector3(94f, 2.4f, 34f), new Vector3(78f, 2.2f, 44f), new Vector3(44f, 2f, 50f), new Vector3(44f, 1.8f, 53f)) },
+                Cam = Dolly(new Vector3(96f, 3.2f, 36f), new Vector3(84f, 2.8f, 42f), new Vector3(56f, 2.0f, 50f), new Vector3(52f, 1.8f, 52f)) },
             new Shot { Code = "V01", Act = 1, Date = "16/7/1972", Text = "Vòng vây ba mặt hình thành",
                 Cam = Dolly(new Vector3(62f, 11f, 122f), new Vector3(-26f, 11f, 124f), new Vector3(30f, 1f, 98f), new Vector3(-40f, 1f, 98f)) },
             new Shot { Code = "V02-1", Act = 1, Date = "18/7/1972", Text = "Phản kích giành lại các chốt",
@@ -202,6 +202,8 @@ namespace RETURN72.Dev
             cam.depth = (main != null ? main.depth : 0f) - 10f;
             rt = new RenderTexture(W, H, 24, RenderTextureFormat.ARGB32) { antiAliasing = 1 };
             cam.targetTexture = rt;
+            cam.enabled = false;
+            cam.allowHDR = true;
             var data = go.GetComponent<UniversalAdditionalCameraData>() ?? go.AddComponent<UniversalAdditionalCameraData>();
             data.renderPostProcessing = true;
             data.antialiasing = AntialiasingMode.SubpixelMorphologicalAntiAliasing;
@@ -309,7 +311,15 @@ namespace RETURN72.Dev
                 if (GameManager.Instance.State != GameState.Playing) GameManager.Instance.SetState(GameState.Playing);
                 if (i % 30 == 0) HideGameplayMarkers();   // NPC/đồ vật của Hồi có thể dựng muộn
                 shot.Cam(t, out var p, out var l);
-                cam.transform.SetPositionAndRotation(p, Quaternion.LookRotation(l - p, Vector3.up));
+                Quaternion rot = Quaternion.LookRotation(l - p, Vector3.up);
+                cam.transform.SetPositionAndRotation(p, rot);
+                cam.backgroundColor = RenderSettings.fogColor;
+                var mainCam = Camera.main;
+                if (mainCam != null && mainCam != cam)
+                {
+                    mainCam.transform.SetPositionAndRotation(p, rot);
+                    mainCam.backgroundColor = RenderSettings.fogColor;
+                }
 
                 // Mở từ đen 1s, chữ hiện 1–2,2s, giữ tới 15s, tắt dần tới 16,5s, đóng về đen 19–20s.
                 SetAlpha(black, Mathf.Max(1f - sec, Mathf.Clamp01(sec - (Seconds - 1f))));
@@ -317,7 +327,8 @@ namespace RETURN72.Dev
                 SetAlpha(dateText, ta); SetAlpha(bodyText, ta);
                 SetAlpha(tagText, 0.75f * Mathf.Clamp01(sec - 0.5f) * Mathf.Clamp01(Seconds - 0.5f - sec));
 
-                yield return new WaitForEndOfFrame();   // máy quay tự vẽ vào rt như camera thường
+                yield return null;
+                cam.Render();
                 var prev = RenderTexture.active;
                 RenderTexture.active = rt;
                 frame.ReadPixels(new Rect(0, 0, W, H), 0, 0, false);

@@ -332,11 +332,11 @@ namespace RETURN72.World
                     14.8f, wallBreaches[bIdx].pos, wallBreaches[bIdx].yaw, addBoxCollider: false);
             }
 
-            // 4 Cầu đá qua hào năm 1972 (cau.glb) + Mố cầu đá & Bờ đất hai đầu cầu nối khít vào đất liền (KHÔNG lơ lửng trên mặt nước!)
-            await SpawnBridge1972ConnectedAsync(rootWar1972Only, "CauDaVo_Nam_1972",  new Vector3(  0.0f, -0.35f, -15.3f),  90f, lengthM: 23.8f);
-            await SpawnBridge1972ConnectedAsync(rootWar1972Only, "CauDaVo_Tay_1972",  new Vector3(-67.3f,  0.34f,  52.0f),   0f, lengthM: 24.4f);
-            await SpawnBridge1972ConnectedAsync(rootWar1972Only, "CauDaVo_Dong_1972", new Vector3( 67.3f,  0.34f,  52.0f), 180f, lengthM: 24.4f);
-            await SpawnBridge1972ConnectedAsync(rootWar1972Only, "CauDaVo_Bac_1972",  new Vector3(  0.0f,  0.34f, 119.3f), -90f, lengthM: 24.4f);
+            // 4 Cầu đá qua hào năm 1972 (cau.glb) + Mố cầu đá & Bờ đất hai đầu cầu nối khít vào đất liền (KHÔNG ngắn, KHÔNG lơ lửng!)
+            await SpawnBridge1972ConnectedAsync(rootWar1972Only, "CauDaVo_Nam_1972",  new Vector3(  0.0f, -0.35f, -15.3f),  90f, lengthM: 25.4f);
+            await SpawnBridge1972ConnectedAsync(rootWar1972Only, "CauDaVo_Tay_1972",  new Vector3(-67.3f,  0.34f,  52.0f),   0f, lengthM: 26.0f);
+            await SpawnBridge1972ConnectedAsync(rootWar1972Only, "CauDaVo_Dong_1972", new Vector3( 67.3f,  0.34f,  52.0f), 180f, lengthM: 26.0f);
+            await SpawnBridge1972ConnectedAsync(rootWar1972Only, "CauDaVo_Bac_1972",  new Vector3(  0.0f,  0.34f, 119.3f), -90f, lengthM: 26.0f);
             Build1972RiverbanksAndBridgeApproaches(rootWar1972Only);
 
             // 4 Pháo đài góc Vauban gạch vồ trúng pháo (phaodai_1972.glb) thay thế 4 khối pháo đài trơn của 2020s
@@ -511,20 +511,20 @@ namespace RETURN72.World
                 .Configure(CombatFaction.Enemy, EnemyUnitKind.Armor, "Xe tăng M48 địch (Cửa Đông)", 460f, 2.3f, 64f, 28f, 3.1f, 13f, 3.3f, allowMove: true)
                 .SetAssaultWaypoint(new Vector3(68.5f, 0.38f, 52.0f)); // Lăn bánh thẳng lên mặt Cầu Đá Cửa Đông!
 
-            var apcEast = await SpawnModelSimpleAsync(rootWar1972Only, "thietgiap.glb", "XacM113Dich_NgoaiTuongDong",  5.6f, new Vector3( 84.0f, 0.32f, 43.5f), -84f, addBoxCollider: true);
+            var apcEast = await SpawnModelSimpleAsync(rootWar1972Only, "thietgiap.glb", "XacM113Dich_NgoaiTuongDong",  5.6f, new Vector3( 85.5f, 0.32f, 43.5f), -84f, addBoxCollider: true);
             apcEast?.gameObject.AddComponent<CombatUnit1972>()
                 .Configure(CombatFaction.Enemy, EnemyUnitKind.Armor, "Thiết giáp M113 địch (Cửa Đông)", 340f, 2.7f, 62f, 28f, 2.4f, 9.5f, 2.8f, allowMove: true)
-                .SetAssaultWaypoint(new Vector3(79.5f, 0.32f, 46.8f)); // Áp sát bờ đất cao ngoài đầu cầu (x = 79.5 > bờ hào 77.1)
+                .SetAssaultWaypoint(new Vector3(80.8f, 0.32f, 46.2f)); // Đứng trọn trên bờ đất cao ngoài đầu cầu (x >= 80.8, cách mép hào 77.1 hơn 3.7m)
 
-            var tankSouth = await SpawnModelSimpleAsync(rootWar1972Only, "xetang.glb",    "XacXeTangDich_NgoaiBoNam",    6.4f, new Vector3( 16.5f, 0.06f,-34.0f), -14f, addBoxCollider: true);
+            var tankSouth = await SpawnModelSimpleAsync(rootWar1972Only, "xetang.glb",    "XacXeTangDich_NgoaiBoNam",    6.4f, new Vector3( 16.5f, 0.06f,-34.5f), -14f, addBoxCollider: true);
             tankSouth?.gameObject.AddComponent<CombatUnit1972>()
                 .Configure(CombatFaction.Enemy, EnemyUnitKind.Armor, "Xe tăng M48 địch (Bờ Nam)", 460f, 2.3f, 60f, 28f, 3.3f, 12f, 3.3f, allowMove: true)
-                .SetAssaultWaypoint(new Vector3(10.5f, 0.06f, -27.5f)); // Dừng bắn yểm trợ trên bờ đất Nam ngoài hào (z < -25.5)
+                .SetAssaultWaypoint(new Vector3(10.5f, 0.06f, -29.0f)); // Đứng trọn trên bờ đất Nam ngoài hào (z <= -29.0, cách mép hào -25.1 gần 4m)
 
-            var apcSouth = await SpawnModelSimpleAsync(rootWar1972Only, "thietgiap.glb", "XacM113Dich_NgoaiBoNamTrai",  5.6f, new Vector3(-16.5f, 0.06f,-35.0f),  18f, addBoxCollider: true);
+            var apcSouth = await SpawnModelSimpleAsync(rootWar1972Only, "thietgiap.glb", "XacM113Dich_NgoaiBoNamTrai",  5.6f, new Vector3(-16.5f, 0.06f,-35.5f),  18f, addBoxCollider: true);
             apcSouth?.gameObject.AddComponent<CombatUnit1972>()
                 .Configure(CombatFaction.Enemy, EnemyUnitKind.Armor, "Thiết giáp M113 địch (Bờ Nam)", 340f, 2.7f, 60f, 28f, 2.6f, 9.0f, 2.8f, allowMove: true)
-                .SetAssaultWaypoint(new Vector3(-10.5f, 0.06f, -27.5f));
+                .SetAssaultWaypoint(new Vector3(-10.5f, 0.06f, -29.0f));
 
             // Cây cháy & công sự bờ đất ngoài Cửa Đông tạo chiều sâu chiến trường tự nhiên
             await SpawnModelSimpleAsync(rootWar1972Only, "cay_chay_1972.glb", "CayChay_BoNgoaiDong_1", 6.2f, new Vector3(83.5f, 0.31f, 61.5f), 25f, addBoxCollider: false);
